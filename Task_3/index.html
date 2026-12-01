@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-container">
+
+        <header>
+            <h1>☁ Weather Dashboard</h1>
+            <p>Real-time weather updates around the world</p>
+        </header>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="errorMessage"></p>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <main id="weatherContent" class="hidden">
+
+            <section class="current-weather">
+
+                <div class="location">
+                    <h2 id="cityName">City</h2>
+                    <p id="date"></p>
+                </div>
+
+                <div class="temperature-section">
+                    <img id="weatherIcon" src="" alt="Weather icon">
+                    <h1 id="temperature">--°C</h1>
+                </div>
+
+                <h3 id="weatherDescription">Weather condition</h3>
+
+                <div class="weather-details">
+
+                    <div class="detail-card">
+                        <span>💧</span>
+                        <p>Humidity</p>
+                        <h3 id="humidity">--%</h3>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>🌬️</span>
+                        <p>Wind Speed</p>
+                        <h3 id="wind">-- m/s</h3>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>🌡️</span>
+                        <p>Pressure</p>
+                        <h3 id="pressure">-- hPa</h3>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="forecast-section">
+                <h2>5-Day Forecast</h2>
+                <div id="forecastContainer" class="forecast-container"></div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Weather data powered by OpenWeatherMap</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

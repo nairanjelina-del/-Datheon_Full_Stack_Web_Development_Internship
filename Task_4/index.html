@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">ShopEase.</h2>
+
+        <div class="nav-actions">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+
+            <button id="cartButton" class="cart-button">
+                🛒 Cart
+                <span id="cartCount">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <h1>Discover Your Style.</h1>
+            <p>Find products you'll love at amazing prices.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <main class="container" id="products">
+
+        <h2>Explore Products</h2>
+
+        <!-- Category Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-category="electronics">
+                Electronics
+            </button>
+
+            <button class="filter-btn" data-category="jewelery">
+                Jewelry
+            </button>
+
+            <button class="filter-btn" data-category="men's clothing">
+                Men's Clothing
+            </button>
+
+            <button class="filter-btn" data-category="women's clothing">
+                Women's Clothing
+            </button>
+        </div>
+
+        <!-- Product Cards -->
+        <div id="productContainer" class="product-grid">
+            <p>Loading products...</p>
+        </div>
+
+    </main>
+
+    <!-- Cart Overlay -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Shopping Cart Drawer -->
+    <aside id="cartDrawer" class="cart-drawer">
+
+        <div class="cart-header">
+            <h2>Your Shopping Cart</h2>
+            <button id="closeCart" class="close-btn">✕</button>
+        </div>
+
+        <div id="cartItems" class="cart-items">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <div class="cart-summary">
+
+            <div>
+                <span>Subtotal</span>
+                <span id="subtotal">$0.00</span>
+            </div>
+
+            <div>
+                <span>Tax (5%)</span>
+                <span id="tax">$0.00</span>
+            </div>
+
+            <div>
+                <span>Shipping</span>
+                <span id="shipping">$0.00</span>
+            </div>
+
+            <div class="total">
+                <strong>Total</strong>
+                <strong id="grandTotal">$0.00</strong>
+            </div>
+
+            <button id="checkoutButton" class="checkout-btn">
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Checkout Modal -->
+    <div id="checkoutModal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn">✕</button>
+
+            <h2>Order Confirmation</h2>
+            <p id="orderMessage">
+                Your order has been placed successfully!
+            </p>
+
+            <button id="continueShopping" class="checkout-btn">
+                Continue Shopping
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
